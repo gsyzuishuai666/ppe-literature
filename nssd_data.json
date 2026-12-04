@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 13:00:37",
+  "generated_at": "2026-12-04 13:18:10",
   "source": "国家哲学社会科学文献中心 (https://www.ncpssd.cn/)",
   "note": "中国社科院主办的国家级哲学社会科学文献平台，免费开放。已按 NSSD 官方学科分类筛选，含核心期刊 / 集刊 / 优先发布文献。",
   "disciplines": {
@@ -79,6 +79,23 @@
         "source": "国家哲学社会科学文献中心"
       },
       {
+        "title": "AI+知识图谱赋能政治学原理课程教学改革研究",
+        "title_en": "",
+        "authors": [
+          "闫慧青"
+        ],
+        "journal": "公关世界",
+        "year": "2026",
+        "abstract": "结合山西省一流课程建设，以晋中学院思想政治教育专业学科专业基础课程政治学原理为教学改革载体，通过深度融合AI+知识图谱技术，整合11个核心知识模块、98个核心知识点及355个知识节点，构建知识图谱体系，并依托AI助教系统赋能工具，实现教学内容的精准推送与学生个性化学习支持。实践结果显示，采用这一教学模式后，学生理论学习效率与效果上得到了提升，而且在解决政治学领域实际问题方面的能力也得到了显著增强。该模式为地方应用型高校政治学学科践行新文科教育理念提供了可复制、可推广、可借鉴的示范性教学改革方案。",
+        "type": "中文期刊文章",
+        "subject": "AI+;知识图谱;政治学原理;教学改革",
+        "stream": "核心期刊",
+        "core": true,
+        "id": "GGSJ2026022088",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=GGSJ2026022088",
+        "source": "国家哲学社会科学文献中心"
+      },
+      {
         "title": "技术主权双重变奏下的主权谱系与发展型技术主权",
         "title_en": "The Genealogy of Sovereignty under the Dual Variations of Technological Sovereignty and Developmental Technological Sovereignty",
         "authors": [
@@ -130,6 +147,23 @@
         "source": "国家哲学社会科学文献中心"
       },
       {
+        "title": "国企工程项目书记做好职工思想政治工作的责任与担当",
+        "title_en": "",
+        "authors": [
+          "张骥"
+        ],
+        "journal": "时代人物",
+        "year": "2026",
+        "abstract": "项目书记在企业的整体工作中是一个特殊的角色，既肩负重任，又掌握一定的权力。为强化各级党组织书记抓党建的第一责任人意识，使基层党建工作化“虚”为“实”。本文结合项目施工一线的特点与多元用工的现实状况，立足政治、管理、队伍、发展四大责任，聚焦思想引领、动态感知、矛盾化解等核心领域，以务实举措筑牢职工思想根基，凝聚施工合力，推动思政工作与项目建设深度融合，彰显国有企业基层党组织的政治优势与组织优势。",
+        "type": "中文期刊文章",
+        "subject": "工程项目书记;职工思想政治工作;责任担当;国企党建",
+        "stream": "核心期刊",
+        "core": true,
+        "id": "SDRW2026032059",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=SDRW2026032059",
+        "source": "国家哲学社会科学文献中心"
+      },
+      {
         "title": "可控的计算：政治智能体的运行机理与范式建构",
         "title_en": "Controllable Computation: Operational Mechanism and Paradigm Construction of Political Agents",
         "authors": [
@@ -144,24 +178,6 @@
         "core": true,
         "id": "SXDXXBZXSHKXB2026006018",
         "link": "https://www.ncpssd.cn/Literature/readurl?id=SXDXXBZXSHKXB2026006018",
-        "source": "国家哲学社会科学文献中心"
-      },
-      {
-        "title": "司法裁判文书的思想政治教育功能探赜",
-        "title_en": "Exploration of the ideological and political education function of judicial judgment documents",
-        "authors": [
-          "杨新莹",
-          "常雨晴"
-        ],
-        "journal": "河南理工大学学报：社会科学版",
-        "year": "2026",
-        "abstract": "司法裁判文书作为法院审理案件就实体与程序法律问题作出的具有法律约束力的书面判决、裁定或者决定，不仅具有定分止争的法律功效，更蕴含着丰富的思想政治教育价值。司法裁判文书通过思想政治教育功能实现逻辑分析，明确了其在培育社会主义核心价值观、弘扬中华优秀传统美德、筑牢社会法治信仰根基等方面独特的思想政治教育功能。司法裁判文书可以通过深化思政元素挖掘、构建多元传播体系、凝聚协同育人合力等实践路径，用好思想政治教育资源，在全社会最大程度发挥其教育效能。",
-        "type": "中文期刊文章",
-        "subject": "司法裁判文书;思想政治教育功能;核心价值观;德法兼治;权利义务",
-        "stream": "核心期刊",
-        "core": true,
-        "id": "HNLGDXXBSHKXB2026006007",
-        "link": "https://www.ncpssd.cn/Literature/readurl?id=HNLGDXXBSHKXB2026006007",
         "source": "国家哲学社会科学文献中心"
       },
       {
@@ -216,6 +232,24 @@
         "core": true,
         "id": "ZGZFDXXB2026006005",
         "link": "https://www.ncpssd.cn/Literature/readurl?id=ZGZFDXXB2026006005",
+        "source": "国家哲学社会科学文献中心"
+      },
+      {
+        "title": "生成式人工智能推动政治学学科的三重变革",
+        "title_en": "A Triple Transformation of the Discipline of Political Science Driven by Generative AI",
+        "authors": [
+          "刘颜俊",
+          "周星宇"
+        ],
+        "journal": "东南学术",
+        "year": "2026",
+        "abstract": "以大语言模型为代表的生成式人工智能正在重塑政治学的景观，成为政治学发展的重要推力。首先，作为研究对象的人工智能，拓展出生成式人工智能的政治偏见、对人工智能的风险规制、基于人工智能的国家治理、人工智能全球治理等新议题。其次，作为研究工具的生成式人工智能，重塑了“研究问题—研究设计—研究答案”的科学研究基本步骤，通过优化假设、实验、调查、仿真、内容分析、统计分析、案例研究等，促进政治学方法乃至理论范式的变革。最后，生成式人工智能的政治学教学应用展现出潜力，通过训练批判性思维和学术规范意识、提升人工智能素养，能较好地用其利、避其害。总体上，生成式人工智能推动了政治学知识创造和知识传播的革新，为学科发展开辟了新图景。",
+        "type": "中文期刊文章",
+        "subject": "生成式人工智能;政治学;人工智能的政治;人工智能治理;人工智能素养",
+        "stream": "核心期刊",
+        "core": true,
+        "id": "DNXS2026006016",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=DNXS2026006016",
         "source": "国家哲学社会科学文献中心"
       },
       {
@@ -289,41 +323,6 @@
         "source": "国家哲学社会科学文献中心"
       },
       {
-        "title": "后硅基时代人机关系的算法殖民与权力重构——基于生命政治学的批判视角",
-        "title_en": "Algorithmic colonization and power reconfiguration in human-machine relationships in the post-silicon era: A critical perspective based on biopolitics",
-        "authors": [
-          "王宇晴",
-          "邓伯军"
-        ],
-        "journal": "浙江理工大学学报：社会科学版",
-        "year": "2026",
-        "abstract": "人机关系不仅能够清晰地呈现各时代的生产力发展状况，也能反映不同时代的权力关系。在后硅基时代，计算载体与智能形态将突破传统硅基芯片的限制，机器开始具有“类生命”特征，能够自我学习、自我进化。但“类生命”背后是资本权力的操控。从生命政治学视角探析大数据算法对人的行为、情绪的预测和干预，发现其表面上调节与优化人的整体生命，实际往往伴随着对所谓“异常生命”的隐性或显性的排斥。资本机器对生命的入侵是一个渐进的过程：物理交互是神经接口与生物传感器将身体感知数据化，使生命体征沦为可量化监控的对象；进而侵入人的精神世界，系统捕获记忆、情感，使人的意识活动沦为资本增殖的精神原料；最终硅基智能以“算法生命体”形态重塑生命定义。在此背景下，唯有辨明人机关系的演化逻辑与权力本质，才能在技术革新中摆脱智能文明时代的治理困境，进而追求人的自由全面发展。",
-        "type": "中文期刊文章",
-        "subject": "具身认知;人机关系;虚体;算法;生命政治学;权力;后硅基时代",
-        "stream": "核心期刊",
-        "core": true,
-        "id": "ZJLGDXXBSHKXB2026005008",
-        "link": "https://www.ncpssd.cn/Literature/readurl?id=ZJLGDXXBSHKXB2026005008",
-        "source": "国家哲学社会科学文献中心"
-      },
-      {
-        "title": "建构中国政治学自主知识体系的探索与启示——基于田野政治学与历史政治学的比较分析",
-        "title_en": "Constructing the Autonomous Knowledge System of Chinese Political Science: Pathways Exploration and Practical Implications——A Comparative Study of Field Politics and Historical Politics",
-        "authors": [
-          "黄振华"
-        ],
-        "journal": "社会科学",
-        "year": "2026",
-        "abstract": "建构中国政治学自主知识体系是政治学学科发展的内在要求。田野政治学和历史政治学是当前建构政治学自主知识体系的重要探索，具有重要的分析价值。两种研究路径在建构政治学自主知识体系方面，既存在诸多共识，也有较强的互鉴空间。其一，两种研究路径均在反思中发展成型，分别形成“自上而下”和“由外而内”的反思性知识生产样态。其二，两种研究路径都带有方法转型的共同特征，通过“田野调查”和“历史分析”拓展了基于中国经验的知识生产空间。其三，两种研究路径均以理论创新为核心目标，通过“概念建构”和“理论重构”推动政治学自主知识体系的内源式发展。反思驱动、方法驱动和创新驱动，既勾勒出田野政治学和历史政治学的发展脉络，也为中国政治学自主知识体系的建构提供了经验借鉴与路径参考。从两种研究路径的发展历程来看，未来还需要在深化体系建构、拓展研究议题、关照实践发展等方面持续努力，进一步提升建构中国政治学自主知识体系的内在价值。",
-        "type": "中文期刊文章",
-        "subject": "中国政治学;自主知识体系;田野政治学;历史政治学",
-        "stream": "核心期刊",
-        "core": true,
-        "id": "SHKX2026009006",
-        "link": "https://www.ncpssd.cn/Literature/readurl?id=SHKX2026009006",
-        "source": "国家哲学社会科学文献中心"
-      },
-      {
         "title": "中国新型政党制度规范体系的构建逻辑、结构层次与作用机制",
         "title_en": "Construction Logic, Structural Levels, and Operational Mechanisms of the Normative Framework of China's New Type of Political Party System",
         "authors": [
@@ -339,6 +338,24 @@
         "core": true,
         "id": "QS2026006005",
         "link": "https://www.ncpssd.cn/Literature/readurl?id=QS2026006005",
+        "source": "国家哲学社会科学文献中心"
+      },
+      {
+        "title": "良法善治护民心安：基于社会公平感与民主实践评价的分析",
+        "title_en": "Good Governance and Sound Laws Safeguard Public Peace of Mind: An Analysis Based on Social Equity Perception and Democratic Practice Evaluation",
+        "authors": [
+          "郑建君[1,2,3]",
+          "张浣柳[2,3]"
+        ],
+        "journal": "中国政法大学学报",
+        "year": "2026",
+        "abstract": "安全感是人民美好生活感知的重要方面，精准测度并提升公众安全感是增进民生福祉的关键路径，然现有研究尚未对其形成机制展开系统有效的实证分析。基于程序正义理论，本研究以社会公平感为中介变量、以民主实践评价为调节变量，深入剖析治理法治化对公众安全感的影响效应、作用机制和边界条件。本研究运用多水平结构方程模型，通过对全国31个省、市、自治区（不包括香港、澳门和台湾）的12480份数据分析发现：（1）治理法治化显著正向影响公众安全感；（2）社会公平感在治理法治化与公众安全感之间发挥中介作用；（3）民主实践评价不仅正向调节治理法治化与社会公平感之间的关系，还强化了社会公平感的中介效应。研究结论表明，党和政府应全方位推动治理法治化和民主实践进程，提升公众的社会公平感知，切实增强人民群众的心理安全感。",
+        "type": "中文期刊文章",
+        "subject": "治理法治化;公众安全感;社会公平感;民主实践评价",
+        "stream": "核心期刊",
+        "core": true,
+        "id": "ZGZFDXXB2026006006",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=ZGZFDXXB2026006006",
         "source": "国家哲学社会科学文献中心"
       },
       {
@@ -426,23 +443,6 @@
         "core": true,
         "id": "JCYXX2026011007",
         "link": "https://www.ncpssd.cn/Literature/readurl?id=JCYXX2026011007",
-        "source": "国家哲学社会科学文献中心"
-      },
-      {
-        "title": "民主“概念旅行”中的正当性确立及“本土化”建构",
-        "title_en": "The Establishment of Legitimacy and the Construction of Localization in the \"Traveling Concept\" of Democracy",
-        "authors": [
-          "赵宬斐"
-        ],
-        "journal": "浙江学刊",
-        "year": "2026",
-        "abstract": "民主概念知识生成及其旅行，其语义和意义必然会发生变化。在中国近现代历史语境中，民主概念主要通过译介、传播及创造性转化逐渐与中国现实需求结合在一起不断发生跃迁，获得了正当性确立；在探讨民主概念旅行时应该坚持以宽广的知识观视角，将其置于动态化的历史变革与现实境遇中加以考察和理解，才能使民主概念通过不断地“创造性转化”最终实现全过程人民民主的“本土化”建构。",
-        "type": "中文期刊文章",
-        "subject": "民主;概念旅行;全过程人民民主;正当性;“本土化”",
-        "stream": "核心期刊",
-        "core": true,
-        "id": "ZJXK2026006017",
-        "link": "https://www.ncpssd.cn/Literature/readurl?id=ZJXK2026006017",
         "source": "国家哲学社会科学文献中心"
       },
       {
@@ -1028,6 +1028,60 @@
         "source": "国家哲学社会科学文献中心"
       },
       {
+        "title": "投资于物与投资于人紧密结合对构建中国政治经济学自主知识体系的原创性学理贡献",
+        "title_en": "The Original Theoretical Contribution of Closely Integrating Investment in Material Resources with Investment in Human Capital to the Construction of an Independent Knowledge System of Chinese Political Economy",
+        "authors": [
+          "陈绍辉",
+          "孙熙国"
+        ],
+        "journal": "当代经济管理",
+        "year": "2026",
+        "abstract": "加快构建中国自主的知识体系是新时代中国哲学社会科学的重大战略任务，而中国自主政治经济学的建构是其重要内容。习近平总书记提出的“必须坚持投资于物和投资于人紧密结合”的重大论断，是中国共产党立足百余年实践、以马克思主义政治经济学为指导形成的标志性理论创新。投资于物与投资于人紧密结合突破了西方经济学物本与人本二元对立的范式桎梏，破解了资本主义生产方式下物的积累与人的发展的内在对抗性矛盾，在重构政治经济学核心逻辑、发展马克思主义劳动价值论与剩余价值理论、创新现代化发展方式、建构人的全面发展的经济实现路径等维度，为中国自主政治经济学作出了系统性、原创性的学理贡献，不仅为中国经济高质量发展提供了科学指引，也为人类文明进步贡献了中国智慧。",
+        "type": "中文期刊文章",
+        "subject": "投资于人;习近平经济思想;守正创新;构建中国自主知识体系",
+        "stream": "核心期刊",
+        "core": true,
+        "id": "DDJJGL2026011002",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=DDJJGL2026011002",
+        "source": "国家哲学社会科学文献中心"
+      },
+      {
+        "title": "中国本土现代经济学标识性概念构建的历史、经验与启示",
+        "title_en": "The History, Experience and Enlightenment of the Construction of Distinctive Concepts in China's Indigenous Modern Economics",
+        "authors": [
+          "魏崇辉",
+          "彭一鸣"
+        ],
+        "journal": "当代经济管理",
+        "year": "2026",
+        "abstract": "构建中国经济学自主知识体系的逻辑起点是构建中国本土现代经济学标识性概念。中国本土现代经济学标识性概念根植于“两个结合”中，以马克思主义政治经济学为指导，体现了对现代西方经济学和中国传统经济思想合理成分的吸收，对中国经济建设、改革实践经验的总结。中国本土现代经济学标识性概念群呈现出革命逻辑下新民主主义经济统摄的概念体系（1921—1956年）、建制逻辑下社会主义计划经济统摄的概念体系（1957—1977年）、发展逻辑下社会主义市场经济统摄的概念体系（1978—2012年）、复兴逻辑下高水平社会主义市场经济统摄的概念体系（2013年至今）四个样态，包含“农民个体经济”“国营经济”“公私合营”“四马分肥”“计划分配”“共同富裕”“三个主体、三个补充”“两参一改三结合”“两个毫不动摇”“社会主义市场经济体制”“橄榄型分配格局”“高水平社会主义市场经济体制”等一系列概念。中国本土现代经济学标识性概念",
+        "type": "中文期刊文章",
+        "subject": "中国共产党;本土经济学标识性概念;概念体系;自主知识体系",
+        "stream": "核心期刊",
+        "core": true,
+        "id": "DDJJGL2026011001",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=DDJJGL2026011001",
+        "source": "国家哲学社会科学文献中心"
+      },
+      {
+        "title": "法国调节学派的理论更新及启示",
+        "title_en": "The Theoretical Renewal of the French Regulation School and Its Implications",
+        "authors": [
+          "高雅蓉",
+          "程恩富[2,3]"
+        ],
+        "journal": "河北经贸大学学报",
+        "year": "2026",
+        "abstract": "进入21世纪以来，金融化、平台经济、生态危机与地缘政治冲突相互交织，面对当代资本主义的新变化，法国调节学派主要从三个方面更新了其理论框架：一是将积累分析由传统的生产—消费关系拓展至金融化、数字化等新的积累领域，推动积累逻辑的延伸；二是突破传统制度形式的分析边界，将生态环境、性别关系、知识体制等纳入调节的考察范围，推动制度形式的扩展；三是由对危机内生性和层次性的解释进一步转向多重危机叠加机制的时间性分析，推动危机理论的深化。这一理论更新在强化制度分析和现实解释力的同时，也存在资本主义基本矛盾分析相对弱化、制度分析边界趋于模糊以及替代性制度方案建构不足等局限。对于中国政治经济学而言，其意义更多在于提供一种可供借鉴的分析视角。",
+        "type": "中文期刊文章",
+        "subject": "法国调节学派;制度分析;理论演进;现代政治经济学创新",
+        "stream": "核心期刊",
+        "core": true,
+        "id": "HBJMDXXB2026006002",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=HBJMDXXB2026006002",
+        "source": "国家哲学社会科学文献中心"
+      },
+      {
         "title": "文化企业数字化转型对企业韧性的影响效应研究——基于人文经济学的分析",
         "title_en": "Research on the Impact of Digital Transformation of Cultural Enterprises on Corporate Resilience——Based on the Analysis of Humanistic Economics",
         "authors": [
@@ -1043,6 +1097,23 @@
         "core": true,
         "id": "XDJJTT2026011007",
         "link": "https://www.ncpssd.cn/Literature/readurl?id=XDJJTT2026011007",
+        "source": "国家哲学社会科学文献中心"
+      },
+      {
+        "title": "从分立到共生：人文经济学两条研究路径的张力与融通",
+        "title_en": "From Separation to Coexistence: The Tension and Integration of Two Research Paths in Humanities Economics",
+        "authors": [
+          "王先鹏"
+        ],
+        "journal": "河北经贸大学学报",
+        "year": "2026",
+        "abstract": "当前人文经济学研究呈现“文化经济化”与“经济（学）文化化”两条基本研究路径的分野。前者将文化界定为可计量的经济要素与产业载体，后者则以文化为透镜审视并批判西方经济学的“去人化”倾向。两条路径在问题意识与方法论层面存在分野，却共享“经济发展服务于人的全面发展”的根基。就二者联系而言，“经济（学）文化化”为“文化经济化”锚定价值理性，规避产业扩张中的功利化失范；“文化经济化”为“经济（学）文化化”提供实践载体，使理论思辨转化为可介入现实治理的制度工具。推进人文经济学两条研究路径深度融通，需构建结构化融通机制：学理纠偏层面实现范式的重塑，摒弃量化崇拜与纯粹的理论批判；制度嵌入层面推动人文内核与政策规则的绑定，建立分类管理与复合考核体系；载体互嵌层面促进产业转型、事业提质与民生评价的有机联动。由此形成“价值思辨—制度约束—实践落地—范式迭代”的链条，为人文经济学的学科化与体系化开辟可行路径。",
+        "type": "中文期刊文章",
+        "subject": "人文经济学;文化经济化;经济（学）文化化;“文化—经济”互构",
+        "stream": "核心期刊",
+        "core": true,
+        "id": "HBJMDXXB2026006001",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=HBJMDXXB2026006001",
         "source": "国家哲学社会科学文献中心"
       },
       {
@@ -1081,75 +1152,6 @@
         "core": true,
         "id": "WLKJ2026021040",
         "link": "https://www.ncpssd.cn/Literature/readurl?id=WLKJ2026021040",
-        "source": "国家哲学社会科学文献中心"
-      },
-      {
-        "title": "主权“平台化”：平台资本主义时代数字主权的扩张、垄断及治理",
-        "title_en": "The \"Platformization\" of Sovereignty: Expansion and Monopoly of Digital Sovereignty in the Age of Platform Capitalism",
-        "authors": [
-          "戴子薇"
-        ],
-        "journal": "信阳师范大学学报：哲学社会科学版",
-        "year": "2026",
-        "abstract": "平台经济的迅速兴起塑造出一种以依附性、层级化与占有性为特征的权力结构，平台资本主义由此成为理解当代数字主权演变的重要视角。平台资本主义推动数字主权在纵向上呈现权力积累方式之变，在横向上表现为权力扩张形态之变，最终在空间维度上逐步形成以平台为核心的权力垄断格局。从马克思主义政治经济学视角来看，平台无限扩张推动数字主权依附化，平台生产私有推动数字主权层级化，平台集中配置推动数字主权资本化。面对这一趋势，有必要在资源层面超越“依附性”，迈向以契约化为基础的权利保障机制；在算法层面破除“层级化”，通过重建公平竞争与强化算法问责以限制平台支配权力；在制度层面克服“占有性”，以重塑数据公共性与数字主权，回应平台资本对公共领域的挤压，从而实现超越平台资本主义垄断的数字主权治理。",
-        "type": "中文期刊文章",
-        "subject": "平台资本主义;平台经济;数字主权;国家主权;马克思主义政治经济学",
-        "stream": "核心期刊",
-        "core": true,
-        "id": "XYSFXYXBZXSHKXB2026006008",
-        "link": "https://www.ncpssd.cn/Literature/readurl?id=XYSFXYXBZXSHKXB2026006008",
-        "source": "国家哲学社会科学文献中心"
-      },
-      {
-        "title": "词元经济的资本视界与中国治理——基于马克思主义政治经济学的分析",
-        "title_en": "Token Economy from the Capital Perspective and China's Governance——An Analysis from the Perspective of Marxist Political Economy",
-        "authors": [
-          "彭淇琛"
-        ],
-        "journal": "北京工业大学学报：社会科学版",
-        "year": "2026",
-        "abstract": "随着数智技术的发展与通用人工智能的规模化应用，词元经济作为智能时代的高阶无形经济形态正加速兴起，催生出数字经济领域全新的生产方式、价值形态与流通体系。从马克思主义政治经济学视角来看，词元经济的形态演进在资本主义制度框架下深度契合数字资本主义的发展脉络，中性的技术计量单元在资本掌控下演化为词元资本，推动资本形态摆脱传统实体生产的物象束缚，迈向符号化、语义化的新型统治样态。在西方产业实践中，资本既在生产端借助词元通用计量规则规训智能劳动、隐性攫取剩余价值，也在分配端通过金融化运作、算力垄断分割社会财富，形成新型剥削机制。新时代中国词元经济的发展，必须跳出西方“资本至上”的逐利逻辑，坚持以人民为中心的根本立场；摒弃脱实向虚的金融化寄生模式，立足实体经济筑牢产业根基；通过系统性、前瞻性治理化解产业失衡风险，探索彰显社会主义属性、兼具活力与公平的词元经济高质量发展路径。",
-        "type": "中文期刊文章",
-        "subject": "词元经济;词元资本;驾驭资本;马克思主义政治经济学;智能经济新形态",
-        "stream": "核心期刊",
-        "core": true,
-        "id": "BJGYDXXBSHKXB2026006011",
-        "link": "https://www.ncpssd.cn/Literature/readurl?id=BJGYDXXBSHKXB2026006011",
-        "source": "国家哲学社会科学文献中心"
-      },
-      {
-        "title": "中国生态经济学的缘起、进展及前瞻",
-        "title_en": "The Origin, Progress, and Prospect of Ecological Economics in China",
-        "authors": [
-          "李周"
-        ],
-        "journal": "山西师大学报：社会科学版",
-        "year": "2026",
-        "abstract": "生态经济学具有三大特点：研究人与自然的关系，倡导包容性，研究内容动态升级。其核心任务是构建人与自然和谐共生的经济学理论框架，创建竞争与合作相容的经济学方法，建立私有品与公共品融合的经济学机制，以扭转生态资产过度占用、自然资源过度利用、生活物品过度消费的状态，并使生态资产得到充分保值增值。生态经济学的理论基础、基本假设、追求目标、运行机制、方法论均不同于主流经济学。我国的生态系统服务价值核算、生态服务价值实现的进展快于国外：国外还停留在论述阶段，我国已成为各级政府生态管理的常规工作。生态经济研究今后将从四个维度展开：一是用政治经济学方法把生态系统的重要性论述清楚，二是用统计学方法把生态价值核算清楚，三是用营销学方法把生态产品和生态服务价值付诸实现，四是用管理学方法把生态产品和生态服务做优、做强、做大。",
-        "type": "中文期刊文章",
-        "subject": "人与自然关系;生态经济;生态服务价值核算;生态服务价值实现",
-        "stream": "核心期刊",
-        "core": true,
-        "id": "SXSDXBSHKXB2026006010",
-        "link": "https://www.ncpssd.cn/Literature/readurl?id=SXSDXBSHKXB2026006010",
-        "source": "国家哲学社会科学文献中心"
-      },
-      {
-        "title": "西方人文经济思想的内在演进与新时代人文经济学的理论超越",
-        "title_en": "",
-        "authors": [
-          "魏鹏举",
-          "吴苗苗"
-        ],
-        "journal": "社会科学研究",
-        "year": "2026",
-        "abstract": "西方人文经济思想基本经历了古希腊经济哲学时期的孕育与起源、古典经济学时期人本情怀的萌芽与积淀、新古典经济学时期人文思考的反思与纠偏、当代西方主流经济学背景下人文修正的探索与发展，以及21世纪以来人文向度的拓展与深化等五个阶段。相关思想虽不断拓展经济学的人文关切，但总体来看始终未能突破西方主流经济学范式及其资本逻辑的深层约束。对比分析表明，新时代人文经济学立足中国式现代化实践，在理论范式、价值主体、文化与经济关系、发展目标和实践意义等方面形成了具有自身特色的理论逻辑，不仅为理解中国式现代化的经济社会实践提供了新的理论视角，也为世界探索更加多元的现代化发展道路提供了重要理论资源和发展启示。",
-        "type": "中文期刊文章",
-        "subject": "人文经济思想;新时代人文经济学;经济发展观;比较研究",
-        "stream": "核心期刊",
-        "core": true,
-        "id": "SHKXYJ2026006019",
-        "link": "https://www.ncpssd.cn/Literature/readurl?id=SHKXYJ2026006019",
         "source": "国家哲学社会科学文献中心"
       },
       {
@@ -1845,6 +1847,23 @@
         "source": "国家哲学社会科学文献中心"
       },
       {
+        "title": "神经例外主义及其论争——从心身关系的视角看",
+        "title_en": "Neuroexceptionalism and Its Controversy: A Perspective from the Relationship Between Mind and Body",
+        "authors": [
+          "李珍"
+        ],
+        "journal": "道德与文明",
+        "year": "2026",
+        "abstract": "神经例外主义主张神经数据具有独特性，应获得法律和伦理规制上的特别保护，并据此呼吁创设新型“神经权利”。从心身关系视角审视这一主张，通过考察整合信息论、全局工作空间理论与高阶思维理论这三种意识的神经关联理论揭示出，神经数据与意识经验之间的对应关系始终面临不确定性。与此同时，意识的现象属性在道德地位、道德责任与道德知识中发挥着不可替代的作用，规范性的来源无法脱离第一人称的意识经验。神经伦理治理应摒弃例外主义，回归既有规范框架，在抵制本质主义过度诠释的同时促进科学和人文“两种文化”的对话，守护意识经验的内在价值。",
+        "type": "中文期刊文章",
+        "subject": "神经权利;神经例外主义;心身关系;现象意识;神经伦理学",
+        "stream": "核心期刊",
+        "core": true,
+        "id": "DDYWM2026006007",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=DDYWM2026006007",
+        "source": "国家哲学社会科学文献中心"
+      },
+      {
         "title": "以问题为中心：构建当代中国应用伦理学自主知识体系的视角和方法",
         "title_en": "Problem-Centered: Perspectives and Methods for Constructing the Independent Knowledge System of Contemporary Chinese Applied Ethics",
         "authors": [
@@ -1963,23 +1982,6 @@
         "core": true,
         "id": "TJSHKX2026005003",
         "link": "https://www.ncpssd.cn/Literature/readurl?id=TJSHKX2026005003",
-        "source": "国家哲学社会科学文献中心"
-      },
-      {
-        "title": "从思辨伦理学到存在伦理学：马克思伦理思想的范式革命与叙事框架",
-        "title_en": "From Speculative Ethics to Existential Ethics: The Paradigm Revolution and Narrative Framework of Marx's Ethical Thoughts",
-        "authors": [
-          "杨荣"
-        ],
-        "journal": "理论月刊",
-        "year": "2026",
-        "abstract": "马克思伦理思想是在超越抽象的思辨伦理学范式基础上展开的现实的存在伦理学范式。存在伦理学范式的确立表明，马克思关注的是合乎人性的人的存在状态的探索与建构。其具体体现为：以现实的社会关系为基础的关系性存在构成存在伦理学的理论前提，以自由自觉的劳动为基础的劳动性存在构成存在伦理学的现实根基，以自由人的联合体为基础的共生性存在构成存在伦理学的价值指引。从“理论—现实—未来”的逻辑闭环揭示马克思对这些问题的系统考量，能够为深入理解马克思的伦理思想、回应国外学界的相关争论提供一条有益的路径。",
-        "type": "中文期刊文章",
-        "subject": "马克思;伦理;社会关系;劳动;联合体",
-        "stream": "核心期刊",
-        "core": true,
-        "id": "LLYK2026009004",
-        "link": "https://www.ncpssd.cn/Literature/readurl?id=LLYK2026009004",
         "source": "国家哲学社会科学文献中心"
       },
       {
@@ -2404,20 +2406,38 @@
         "source": "国家哲学社会科学文献中心"
       },
       {
-        "title": "论梁漱溟、牟宗三对佛学与哲学的会通——佛学是否具有本体论？",
-        "title_en": "",
+        "title": "从巴黎拱廊街到柏林单向街：本雅明城市美学思想中的“微观凝视”",
+        "title_en": "From the Paris Arcades to One-Way Street in Berlin： On Microscopic Gaze in Walter Benjamin’s Urban Aesthetics",
         "authors": [
-          "丁建华"
+          "陈影"
         ],
         "journal": "中北大学学报：社会科学版",
-        "year": "2025",
-        "abstract": "近现代，随着西方文化的传入，佛学是否是哲学的议题，开始进入研究者们的视野，章太炎、欧阳竟无、太虚等都参与了这一讨论，其中，尤以梁漱溟与牟宗三最具代表性，在该议题上具有系统性论述。梁漱溟一方面认为，佛学否定知识，并不是哲学；但另一方面，他又通过指称如来藏、阿赖耶识等概念为哲学意义上的本体，称此为佛学的本体论，以哲学的形式在大学开讲佛学。相较于梁漱溟，牟宗三则肯定佛学就是哲学，并且是中国哲学史中极为重要的组成部分，但是，他却明确表示，佛学是不讲本体的，甚至认为佛学是否定实有意义的本体论的。梁漱溟与牟宗三关于佛学是否是哲学的不同观点，究其原因，在于两者对传统佛学的核心概念是否具有本体论特质持不同看法。",
+        "year": "2026",
+        "abstract": "本雅明笔下的巴黎拱廊街和柏林单向街彰显出其城市美学思想中的微观凝视。通过对“作为居室的全景拱廊街”和“微观意象拼贴与单向街”的探究，本雅明挖掘微观凝视中的喀巴拉神秘主义底色，特别是他把莱布尼茨的单子论与喀巴拉神秘主义联结到一起。微观凝视下的城市细节彰显了世界图景，并借此开启了通往真理的道路。",
         "type": "中文期刊文章",
-        "subject": "佛学 哲学 梁漱溟 牟宗三",
+        "subject": "拱廊街；单向街；本雅明；微观凝视",
         "stream": "优先发布",
         "core": false,
-        "id": "PRP1341351807879741440",
-        "link": "https://www.ncpssd.cn/Literature/readurl?id=PRP1341351807879741440",
+        "id": "PRP1561715251060146176",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=PRP1561715251060146176",
+        "source": "国家哲学社会科学文献中心"
+      },
+      {
+        "title": "唯美主义与先锋派何以沦为政治审美化的帮凶？——基于本雅明美学视角的考察",
+        "title_en": "Why Aestheticism and Avant-garde Become the Accomplices of Political Aestheticization? --An Investigation from the Perspective of Benjamin’s Aesthetics",
+        "authors": [
+          "温权",
+          "武畅"
+        ],
+        "journal": "中北大学学报：社会科学版",
+        "year": "2026",
+        "abstract": "唯美主义与先锋派沦为法西斯政治审美化帮凶的核心原因，可从本雅明美学视角展开分析：唯美主义执着于纯粹形式，延续宗教艺术的仪式价值却将超验意蕴转译为“美”的先验形式，形成内容空虚的审美仪式框架，为政治权力注入意识形态内容提供可能；先锋派以极端解构策略爆破形式，却加剧机械复制时代大众的感知涣散与无思，未能建立新的感知与价值体系。法西斯主义精准利用这一历史契机，通过简化固化符号系统、填充民族主义内容，将二者的美学资源挪用为转移经济政治矛盾、推行极权统治的工具。本雅明提出“艺术的政治化”是应对之道，强调内容与形式统一的美学形式，以杜绝政治审美化迷思的可靠路径。",
+        "type": "中文期刊文章",
+        "subject": "本雅明；唯美主义；先锋派；法西斯主义；政治审美化",
+        "stream": "优先发布",
+        "core": false,
+        "id": "PRP1467932620531695616",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=PRP1467932620531695616",
         "source": "国家哲学社会科学文献中心"
       }
     ]
