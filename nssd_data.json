@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 12:44:12",
+  "generated_at": "2026-12-09 09:49:05",
   "source": "国家哲学社会科学文献中心 (https://www.ncpssd.cn/)",
   "note": "中国社科院主办的国家级哲学社会科学文献平台，免费开放。已按 NSSD 官方学科分类筛选，含核心期刊 / 集刊 / 优先发布文献。",
   "disciplines": {
@@ -341,6 +341,23 @@
         "source": "国家哲学社会科学文献中心"
       },
       {
+        "title": "农村基层民主政治建设的困境与实现路径",
+        "title_en": "",
+        "authors": [
+          "李真"
+        ],
+        "journal": "农业经济",
+        "year": "2026",
+        "abstract": "加强农村基层民主政治建设，有利于保障广大农民合法权利，筑牢基层民主政治建设基础；维护农村稳定，构建和谐乡村发展格局；推动乡村全面发展，夯实乡村振兴战略基础。针对农村基层民主政治建设领域存在的困境，建议乡镇政府部门应以提升基层民主政治认知为引领，推动广大群众积极参与基层民主政治实践，激活其参与基层民主建设的内生动力；以一系列制度规范建设重塑村级自治协同格局；以监督体系创新构建农村基层权力规范运行新格局，持续开创基层民主建设新局面。",
+        "type": "中文期刊文章",
+        "subject": "农村基层民主;政治建设;实现路径",
+        "stream": "核心期刊",
+        "core": true,
+        "id": "NYJJ2026011029",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=NYJJ2026011029",
+        "source": "国家哲学社会科学文献中心"
+      },
+      {
         "title": "良法善治护民心安：基于社会公平感与民主实践评价的分析",
         "title_en": "Good Governance and Sound Laws Safeguard Public Peace of Mind: An Analysis Based on Social Equity Perception and Democratic Practice Evaluation",
         "authors": [
@@ -429,20 +446,20 @@
         "source": "国家哲学社会科学文献中心"
       },
       {
-        "title": "全过程人民民主框架下基层党建引领治理效能转化逻辑",
-        "title_en": "Research on the Transformation Mechanism of Primary-Level Party Building Leading Governance Effectiveness from the Perspective of Whole-Process People's Democracy",
+        "title": "习近平党建思想引领生态文明建设：内在逻辑、价值效能与实践进路",
+        "title_en": "Xi Jinping Thought on Party Building Guiding Ecological Civilization Construction: Internal Logic, Value Efficacy and Practical Approaches",
         "authors": [
-          "叶少敏"
+          "王冠文"
         ],
-        "journal": "决策与信息",
+        "journal": "西北工业大学学报：社会科学版",
         "year": "2026",
-        "abstract": "全过程人民民主为新时代基层治理指明了发展方向，而基层党建是实现治理效能提升的根本保证。当前，传统基层治理模式已难适配社会结构变动带来的多元治理需求，制约了党的制度优势向基层治理效能的转化。在基层治理实践中，组织覆盖功能悬浮、民意吸纳渠道碎片化、协商议事参与形式化、决策执行衔接不畅、监督反馈闭环缺失共同构成了基层党建与全过程人民民主融合治理的深层次困境。构建前端民意吸纳、中端共识凝聚、后端监督迭代的全链条治理效能转化机制，能够有效破解基层治理中的突出难题，为推动基层治理现代化、夯实党的执政根基提供坚实的实践支撑。",
+        "abstract": "习近平党建思想为新时代生态文明建设提供根本政治保证、理论指引和组织支撑。马克思主义建党学说同马克思主义生态观在人民立场、实践品格和价值目标上内在贯通，中国共产党百余年来以党建推动生态保护积淀了丰厚的历史经验，新时代生态文明建设的系统性、复杂性和长期性，构成强化党建引领的现实要求。习近平党建思想通过发挥政治定向、系统聚合、长效保障和民生凝聚等效能，有助于锚定绿色发展方向，统筹多元治理主体，增强生态治理连续性稳定性，凝聚全民参与力量。面向人与自然和谐共生的中国式现代化，应健全生态领域党委统筹和责任落实体系，深化生态文明理论宣传教育，织密全域覆盖、跨域联动的党建组织网络，完善制度治党引领生态治理的长效机制，依托新时代群众路线拓宽公众生态参与渠道，推动党的政治优势、组织优势、制度优势和群众工作优势转化为生态文明建设效能。",
         "type": "中文期刊文章",
-        "subject": "全过程人民民主;基层党建;治理效能;转化机制;基层治理",
+        "subject": "习近平党建思想;生态文明建设;党的全面领导;生态治理",
         "stream": "核心期刊",
         "core": true,
-        "id": "JCYXX2026011007",
-        "link": "https://www.ncpssd.cn/Literature/readurl?id=JCYXX2026011007",
+        "id": "XBGYDXXBSHKXB2026006003",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=XBGYDXXBSHKXB2026006003",
         "source": "国家哲学社会科学文献中心"
       },
       {
@@ -512,23 +529,6 @@
         "core": true,
         "id": "HEBSWDXXB2026006009",
         "link": "https://www.ncpssd.cn/Literature/readurl?id=HEBSWDXXB2026006009",
-        "source": "国家哲学社会科学文献中心"
-      },
-      {
-        "title": "全球治理倡议蕴含的科学思维方法探析",
-        "title_en": "",
-        "authors": [
-          "张涵"
-        ],
-        "journal": "哈尔滨市委党校学报",
-        "year": "2026",
-        "abstract": "推动构建更加公正合理的全球治理体系，需要有科学思维方法的指导。习近平提出的全球治理倡议蕴含着丰富的科学思维方法，主要包含：把握历史规律，增强全球治理历史主动的历史思维；强化顶层设计，谋篇布局全球治理格局的战略思维；探究发展逻辑，洞悉全球治理演变本质的辩证思维；统筹变革全局，提高全球治理整体效能的系统思维；筑牢安全红线，防范化解全球治理风险的底线思维。这些科学思维方法有机协同、相辅相成，综合彰显于全球治理倡议中，为更加公正合理的全球治理体系的建设与重构提供了方法论。",
-        "type": "中文期刊文章",
-        "subject": "全球治理倡议;科学思维方法;人类命运共同体",
-        "stream": "核心期刊",
-        "core": true,
-        "id": "HEBSWDXXB2026006010",
-        "link": "https://www.ncpssd.cn/Literature/readurl?id=HEBSWDXXB2026006010",
         "source": "国家哲学社会科学文献中心"
       },
       {
@@ -815,6 +815,24 @@
       }
     ],
     "经济学": [
+      {
+        "title": "低空经济驱动文体旅融合发展的动力机制与实践路径",
+        "title_en": "The Driving Mechanism and Practical Path of Low-Altitude Economy Promoting the Integration of Culture, Sports, and Tourism",
+        "authors": [
+          "向云平",
+          "张小林"
+        ],
+        "journal": "西北工业大学学报：社会科学版",
+        "year": "2026",
+        "abstract": "低空经济作为国家战略性新兴产业，正成为推动文体旅深度融合的新引擎。研究基于产业融合理论，运用文献资料、逻辑分析等方法，系统解析低空经济驱动文体旅融合的动力机制与优化路径。研究认为：低空经济主要通过要素重组、场景创新、价值增值以及协同联动四个机制重塑产业形态，但仍面临空域制度衔接不畅、技术场景转化受限、产品供需匹配失衡、跨域要素流通不畅、风险管控能力薄弱等现实阻滞。据此，提出强化场景空域供给，构建跨部门联动体系、加快技术模块转化，降低场景应用成本、精准对接分层需求，打造差异化产品矩阵、推动跨域要素集聚，构建集群化发展格局、筑牢低空安全底线，健全数字化监管平台等实践路径。",
+        "type": "中文期刊文章",
+        "subject": "低空经济;文体旅融合;空域资源;场景创新;协同治理",
+        "stream": "核心期刊",
+        "core": true,
+        "id": "XBGYDXXBSHKXB2026006016",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=XBGYDXXBSHKXB2026006016",
+        "source": "国家哲学社会科学文献中心"
+      },
       {
         "title": "《民营经济促进法》中信赖保护原则的规范意涵与适用展开",
         "title_en": "The Normative Implications and Application of the Principle of Reliance Protection in the Private Sector Promotion Law",
@@ -1117,6 +1135,24 @@
         "source": "国家哲学社会科学文献中心"
       },
       {
+        "title": "文旅深度融合赋能和美乡村建设的理论内涵与作用机制——人文经济学视角的分析",
+        "title_en": "Theoretical Implications and Action Mechanisms of the Deep Integration of Culture and Tourism in Empowering the Construction of a Beautiful and Harmonious Countryside: A Perspective of Humanistic Economics",
+        "authors": [
+          "黄剑锋",
+          "杨德才"
+        ],
+        "journal": "云南民族大学学报：哲学社会科学版",
+        "year": "2026",
+        "abstract": "文旅深度融合赋能和美乡村建设是以文化赋能经济社会发展的典型议题，人文经济学为探究其理论内涵和作用机制提供了重要视角。作为面向中国式现代化的标识性概念，文旅深度融合与和美乡村建设具有深刻的人文经济学意涵，前者赋能后者的实质是从文旅深度融合新型发展范式向宜居宜业和美乡村新型聚落文明形态的人文化跃迁。这一过程的人文经济学逻辑是，在文化经济化、经济文化化及文化-经济一体化中，文化成为乡村发展的内生动力，促进乡村全面进步。这一逻辑的核心机制在于，文化作为生产资料和价值体系，通过与旅游的深度融合得以创造性转化，进而在经济增长、经济发展、广义发展三个向度上助推乡村的系统性重构。需围绕乡村文化的内生化作用、乡村文旅的差异化发展、乡村重构的体系化合力、农民群众的主体性地位，探寻文旅深度融合赋能和美乡村建设的人文经济路径。",
+        "type": "中文期刊文章",
+        "subject": "文旅深度融合;宜居宜业和美乡村;人文经济学;文化;旅游",
+        "stream": "核心期刊",
+        "core": true,
+        "id": "YNMZDXXBZXSHKXB2026006008",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=YNMZDXXBZXSHKXB2026006008",
+        "source": "国家哲学社会科学文献中心"
+      },
+      {
         "title": "案例教学法在数字经济学课程教学改革中的实践研究",
         "title_en": "",
         "authors": [
@@ -1132,26 +1168,6 @@
         "core": true,
         "id": "ZSJJ2026032045",
         "link": "https://www.ncpssd.cn/Literature/readurl?id=ZSJJ2026032045",
-        "source": "国家哲学社会科学文献中心"
-      },
-      {
-        "title": "以专业为锚，提升公共经济学案例教学质量——探索“市场”与“政府”在塑造现代物流体系中的复杂互动",
-        "title_en": "Using Professionalism as an Anchor to Improve the Teaching Quality of Public Economics Case Studies——Exploring the Complex Interactions Between \"Market\" and \"Government\" in Shaping the Modern Logistics System",
-        "authors": [
-          "崔健",
-          "郭子豪",
-          "龙微",
-          "常帅丽"
-        ],
-        "journal": "物流科技",
-        "year": "2026",
-        "abstract": "公共经济学是公共管理专业核心课程，通过与物流工程与管理专业课程结合，为学生从全局、宏观了解物流行业提供了崭新视角。文章通过知识、能力、价值“三位一体”的教学目标设定，以案例研究为导向和实现路径，探索市场和政府在现代物流体系中的复杂互动，为新时代背景下新文科、新工科人才培养提供方案和路径。",
-        "type": "中文期刊文章",
-        "subject": "公共经济学;新文科;教学改革",
-        "stream": "核心期刊",
-        "core": true,
-        "id": "WLKJ2026021040",
-        "link": "https://www.ncpssd.cn/Literature/readurl?id=WLKJ2026021040",
         "source": "国家哲学社会科学文献中心"
       },
       {
@@ -1243,6 +1259,23 @@
         "source": "国家哲学社会科学文献中心"
       },
       {
+        "title": "隐私保护视角下央行数字货币的经济效应",
+        "title_en": "The Economic Effects of Central Bank Digital Currency from the Perspective of Privacy Protection",
+        "authors": [
+          "贾鹏飞"
+        ],
+        "journal": "重庆社会科学",
+        "year": "2026",
+        "abstract": "随着数字支付的快速普及，个人交易数据的隐私保护问题日益凸显。央行数字货币作为数字时代的法定货币，其设计面临兼顾匿名性和便捷性的核心需求。从隐私保护视角出发，系统考察央行数字货币对消费者支付选择和社会福利的影响。通过对商品类型和支付场景的划分，依次分析未细分央行数字货币和异质性央行数字货币（V型、SR型、CR型）的福利效应，并从信息经济学角度探讨支付行为数据对央行数字货币设计的反馈机制。研究发现：第一，引入介于现金与存款类工具之间的央行数字货币能够提升社会福利，其核心机制在于为线上高隐私商品交易提供中间选项，以轻微的便捷性损失换取隐私收益；第二，异质性央行数字货币通过差异化设计覆盖从小额到大额的全金额区间，为不同隐私偏好的消费者提供更精准的匹配；第三，由央行数字货币衍生出的支付行为数据有助于中央银行优化和完善央行数字货币在额度上限、隐私保护强度和便捷性等方面的设计，为央行数字货币的隐私设计提",
+        "type": "中文期刊文章",
+        "subject": "央行数字货币;数字人民币;便捷性;匿名性;经济效应",
+        "stream": "核心期刊",
+        "core": true,
+        "id": "ZQSHKX2026010005",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=ZQSHKX2026010005",
+        "source": "国家哲学社会科学文献中心"
+      },
+      {
         "title": "中国潮玩品牌出海的营销路径与外贸启示——以泡泡玛特为例",
         "title_en": "Marketing Pathways for Chinese Designer Toy Brands Going Global and Implications for Foreign Trade——The Case of Pop Mart",
         "authors": [
@@ -1312,42 +1345,6 @@
         "core": true,
         "id": "JRPL2026005007",
         "link": "https://www.ncpssd.cn/Literature/readurl?id=JRPL2026005007",
-        "source": "国家哲学社会科学文献中心"
-      },
-      {
-        "title": "畅通货币政策传导机制的重点问题与具体举措",
-        "title_en": "Key Problems and Specific Measures for Smoothing the Monetary Policy Transmission Mechanism",
-        "authors": [
-          "陈道富"
-        ],
-        "journal": "开发性金融研究",
-        "year": "2026",
-        "abstract": "在货币总量保持适度增长的背景下，我国货币政策效能不及预期常被归因于传导渠道阻滞。本文辨析货币政策自上而下政策信号传导与自下而上市场需求反馈的双重运行逻辑，指出当前金融运行矛盾的核心并非传导渠道本身堵塞，而是多重因素叠加形成的信用扩张约束。多部门政策目标分化、风险防控与稳增长目标权衡、政策性职能与市场化经营的内在冲突构成制度层面协同瓶颈；房地产、地方融资平台传统信用底座弱化，货币流通速度下行、跨境资本格局转变，进一步压缩信用扩张现实空间，表现为风险定价机制扭曲、直接融资供给短板突出、“资产荒”与实体“资本荒”并存等现实表征。企业资产回报率下行显著改变信贷需求的成本收益逻辑，金融机构风险承担能力不足放大信用收缩效应。对此，本文提出应以“市场化改革、做减法破除制度约束”为改革主线，从优化结构性货币政策工具运行机制、推动金融资产投资公司常态化运营、完善REITs存量盘活功能、动态校准政策性金融业务",
-        "type": "中文期刊文章",
-        "subject": "货币政策传导;信用扩张约束;结构性货币政策;政策性金融;直接融资",
-        "stream": "核心期刊",
-        "core": true,
-        "id": "KFXJRYJ2026005002",
-        "link": "https://www.ncpssd.cn/Literature/readurl?id=KFXJRYJ2026005002",
-        "source": "国家哲学社会科学文献中心"
-      },
-      {
-        "title": "新财税改革背景下地方财政收入拓展机制研究——以三明市三元区为例",
-        "title_en": "",
-        "authors": [
-          "陈净莲",
-          "章雅婕",
-          "吴雪茹"
-        ],
-        "journal": "商业经济",
-        "year": "2026",
-        "abstract": "中国共产党第二十届中央委员会第三次全体会议对深化财税体制改革、健全地方税体系、增强基层财政保障能力作出重要部署。在地方财政普遍面临增收乏力、结构单一、土地财政依赖度高等现实压力下，革命老区与老工业基地的财政可持续发展问题尤为突出。通过以福建省三明市三元区为研究对象，系统梳理其财政收入运行态势，剖析产业结构失衡、新兴税源不足、债务压力较大等突出问题，从破除传统路径依赖、激活税源培育动能、构建可持续财政生态三个维度，构建地方财政收入拓展机制，为同类地区摆脱财政困境、推动高质量发展提供参考。",
-        "type": "中文期刊文章",
-        "subject": "财税改革;地方财政;财源培育",
-        "stream": "核心期刊",
-        "core": true,
-        "id": "SYJJ2026012038",
-        "link": "https://www.ncpssd.cn/Literature/readurl?id=SYJJ2026012038",
         "source": "国家哲学社会科学文献中心"
       },
       {
@@ -1659,6 +1656,23 @@
         "source": "国家哲学社会科学文献中心"
       },
       {
+        "title": "论爱比克泰德的哲学践行及其当代意义",
+        "title_en": "On Epictetus' Philosophical Practice and Its Contemporary Significance",
+        "authors": [
+          "杨玉昌"
+        ],
+        "journal": "河北师范大学学报：哲学社会科学版",
+        "year": "2026",
+        "abstract": "罗马帝国晚期斯多亚学派哲学家爱比克泰德提出了丰富的哲学践行思想，其内容主要包括区分人的内在与外在，积极运用理性思考，参与平等对话等。与此同时，爱氏还开办哲学学校，将其思想付诸实践。爱氏的哲学践行对于当代哲学咨询实践有着深刻影响。咨询师在哲学咨询中总是自觉或不自觉地运用爱氏的哲学践行思想，通过与来访者进行一种基于理性思考的平等对话，帮助他们实现自我转变，开启新的人生。鉴于当代人正在遭遇越来越多的心理问题，我们有必要深入研究爱氏的哲学践行，努力探索和发掘其实践价值。",
+        "type": "中文期刊文章",
+        "subject": "爱比克泰德;哲学践行;哲学咨询;理性思考;平等对话",
+        "stream": "核心期刊",
+        "core": true,
+        "id": "HBSFDXXBZXSHKXB12026006016",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=HBSFDXXBZXSHKXB12026006016",
+        "source": "国家哲学社会科学文献中心"
+      },
+      {
         "title": "墨子自然哲学的思想特点及其方法论探析",
         "title_en": "On the characteristics of Mozi's natural philosophy and its methodology",
         "authors": [
@@ -1796,23 +1810,6 @@
         "source": "国家哲学社会科学文献中心"
       },
       {
-        "title": "从几何空间到拓扑空间：福柯思想的哲学再定位",
-        "title_en": "From Geometrical Space to Topological Space: A Philosophical Repositioning of Michel Foucault's Thought",
-        "authors": [
-          "汤明洁[1,2]"
-        ],
-        "journal": "世界哲学",
-        "year": "2026",
-        "abstract": "米歇尔·福柯的哲学思想长期以来引发了不同学派的批评：存在主义指责其消解自由主体，批判理论质疑其缺乏规范性根据，分析哲学强调其忽视意向性主体的地位，女性主义理论则担忧其削弱女性解放的可能性。本文认为，这些批评并非单纯源于误读，而是植根于不同的哲学空间预设。本文区分“几何式哲学空间”与“拓扑式哲学空间”两种基本构型，并主张在后者中重释福柯的权力—知识—主体理论：主体不再被理解为先于权力的实体，而是关系网络中的折叠点；规范性不是来自权力之外的超越基础，而体现为关系结构的可变形性；解放亦不意味着逃离权力，而是对权力—主体配置方式的重组。本文通过提出“拓扑式福柯”的解释路径，对福柯的核心理论作出了一种既非决定论亦非相对主义的哲学重构，并系统回应了萨特、哈贝马斯、塞尔及女性主义者的相关质疑，展示出福柯思想在方法论层面的统一性及其当代哲学意义。",
-        "type": "中文期刊文章",
-        "subject": "福柯;理论误读;几何空间;拓扑空间;权力—知识—主体",
-        "stream": "核心期刊",
-        "core": true,
-        "id": "SJZX2026006016",
-        "link": "https://www.ncpssd.cn/Literature/readurl?id=SJZX2026006016",
-        "source": "国家哲学社会科学文献中心"
-      },
-      {
         "title": "进化伦理学视域下的道德生物增强：进化错配论证及其限度",
         "title_en": "Moral Bioenhancement from the Perspective of Evolutionary Ethics: The Evolutionary Mismatch Argument and Its Limits",
         "authors": [
@@ -1861,6 +1858,23 @@
         "core": true,
         "id": "DDYWM2026006007",
         "link": "https://www.ncpssd.cn/Literature/readurl?id=DDYWM2026006007",
+        "source": "国家哲学社会科学文献中心"
+      },
+      {
+        "title": "情绪存在论视角下的海德格尔伦理思想",
+        "title_en": "On Heidegger's Ethical Thought from the Perspective of the Ontology of Mood",
+        "authors": [
+          "刘扬"
+        ],
+        "journal": "四川师范大学学报：社会科学版",
+        "year": "2026",
+        "abstract": "溯源至亚里士多德哲学，可以将存在论与伦理学的关系认定为一种相互契证、相互成就的“回环”：描述共在生活中的灵魂德性是沟通二者的中介。存在论与伦理学的关系在海德格尔那里体现在共在世界学说上，这种学说是一种情绪存在论。《存在与时间》中的“畏死”与《形而上学是什么？》中的“畏”所具有的各种张力表明：《存在与时间》中此在本真性的生存没有世界归属，无法建立一种本源的伦理学。原因在于，《存在与时间》只列举此在的优先地位，没有强调存在“自上而下”的发生以及人应驻足于存在者整体中。与《存在与时间》中的观点不同，海德格尔晚期思想在各个领域赞叹吟咏存在之发生，人参赞于其中，与存在者整体一道，居留而成己。",
+        "type": "中文期刊文章",
+        "subject": "情绪存在论;“畏”;共在世界;亚里士多德;“存在论—伦理学”议题",
+        "stream": "核心期刊",
+        "core": true,
+        "id": "SCSFDXXBSHKXB2026006005",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=SCSFDXXBSHKXB2026006005",
         "source": "国家哲学社会科学文献中心"
       },
       {
@@ -1968,23 +1982,6 @@
         "source": "国家哲学社会科学文献中心"
       },
       {
-        "title": "哲学的实践品性：参与者模型的进路",
-        "title_en": "The Practical Character of Philosophy: A Participant-Model Approach",
-        "authors": [
-          "田海平[1,2]"
-        ],
-        "journal": "天津社会科学",
-        "year": "2026",
-        "abstract": "在参与者模型中，“世界A”总是那个日常要面对和处理的“坏世界”，而“世界B”则是要努力建设的“好世界”。由较差决策S到较好决策P的转变是世界状况“由坏变好”的关键。这是政治哲学、经济哲学、环境哲学、生物哲学、生态哲学、人工智能哲学和生命伦理学等种类繁多的实践哲学诸分支学科所共享的基本前提：它们都应该且只能以伦理学为第一哲学。道德形态学作为“探究世界向好里去”的方法，强调任何抽象的道德原则要落地改变世界，都必须经历“物化”或“赋形”过程。它表明，参与者模型的哲学，不再以理论者对第一因的形而上学探讨为典型特征，而是以实践者面向实践决策的善与正当为着眼点。因此，伦理学被视为“第一哲学”。实践者的实践决策如何从较糟糕的S决策转变为较好的P决策，关乎世界状况的好坏及其改善，因而构成了哲学要对之进行权衡的“伟大的小事”。",
-        "type": "中文期刊文章",
-        "subject": "改变世界;实践哲学;实践品性;伦理学;道德形态学",
-        "stream": "核心期刊",
-        "core": true,
-        "id": "TJSHKX2026005003",
-        "link": "https://www.ncpssd.cn/Literature/readurl?id=TJSHKX2026005003",
-        "source": "国家哲学社会科学文献中心"
-      },
-      {
         "title": "“认识”与“知识”：黑格尔《耶拿体系草稿Ⅱ》的困境与《精神现象学》的突围",
         "title_en": "\"Cognition\" and \"Knowledge\": The Dilemma of Hegel's Jena System Draft II and the Breakthrough of the Phenomenology of Spirit",
         "authors": [
@@ -1999,6 +1996,23 @@
         "core": true,
         "id": "ZXYJ2026010009",
         "link": "https://www.ncpssd.cn/Literature/readurl?id=ZXYJ2026010009",
+        "source": "国家哲学社会科学文献中心"
+      },
+      {
+        "title": "现代物化的发生：物世界的机械化",
+        "title_en": "The Emergence of Modern Reification: The Mechanization of the World of Things",
+        "authors": [
+          "刘森林"
+        ],
+        "journal": "山东社会科学",
+        "year": "2026",
+        "abstract": "近代主体性哲学把物视为只能用因果性、必然性解释的现象之在，其与“自在之物”截然对立，由此成为人自我实现的障碍，被主体贬斥为被动的客体，进而蜕化为一个负面概念，其神圣性、崇高性、整体性、主体性和有机性在新的启蒙文化中逐渐丧失，被平俗性、日常性、碎片化、机械性、被动性甚至僵化与严酷替代，作为负面概念的物化随之形成。德国古典哲学内部的肯定哲学和浪漫派哲学，都曾反思和拒斥在传统哲学的唯理主义和新兴的机械自然观中隐含的机械、物化和冷峻的世界，并高度重视直观、情感、欲望、生成、利益、实践的世界，通过追寻富有生命力和崇高性的世界而拒斥物化和异化的世界。在超越主客体二分框架的新视域内，现代物化问题将得到重新审视，其问题性将明显降低。",
+        "type": "中文期刊文章",
+        "subject": "物化;主体性;机械性;形而上学",
+        "stream": "核心期刊",
+        "core": true,
+        "id": "SDSHKX2026010008",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=SDSHKX2026010008",
         "source": "国家哲学社会科学文献中心"
       },
       {
@@ -2120,23 +2134,6 @@
         "core": true,
         "id": "CBXK2026005006",
         "link": "https://www.ncpssd.cn/Literature/readurl?id=CBXK2026005006",
-        "source": "国家哲学社会科学文献中心"
-      },
-      {
-        "title": "形而上学的基本原理与中西哲学会通",
-        "title_en": "The Basic Principles of Metaphysics and the Integration of Chinese and Western Philosophy",
-        "authors": [
-          "孙利天[1,2]"
-        ],
-        "journal": "浙江学刊",
-        "year": "2026",
-        "abstract": "基于形而上学的基本原理，如何开显中西哲学会通的可能性？本文首先通过梳理西方形而上学的发展脉络，指出由亚里士多德所奠基的本体论思维方式的内在困境，以及康德所发现的二律背反等深层矛盾；继而阐明德国古典哲学对形而上学的理论完善，分析存在、现象和规律的统一，逻辑先在性，以及以人的自由为根基的伦理本体论这三条形而上学基本原理。在此基础上，探索中西哲学会通的可能路径，指出中国传统哲学内蕴本体、现象与规律三位一体的思想结构，宋明理学明确提出逻辑先在性的原则，儒家学说则是在伦理共同体中实现人的自由的可完成的形而上学。",
-        "type": "中文期刊文章",
-        "subject": "形而上学;中西哲学会通;逻辑先在性;伦理本体论",
-        "stream": "核心期刊",
-        "core": true,
-        "id": "ZJXK2026005008",
-        "link": "https://www.ncpssd.cn/Literature/readurl?id=ZJXK2026005008",
         "source": "国家哲学社会科学文献中心"
       },
       {
