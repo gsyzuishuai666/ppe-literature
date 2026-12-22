@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 10:04:04",
+  "generated_at": "2026-12-22 18:53:02",
   "source": "国家哲学社会科学文献中心 (https://www.ncpssd.cn/)",
   "note": "中国社科院主办的国家级哲学社会科学文献平台，免费开放。已按 NSSD 官方学科分类筛选，含核心期刊 / 集刊 / 优先发布文献。",
   "disciplines": {
@@ -1561,6 +1561,24 @@
         "source": "国家哲学社会科学文献中心"
       },
       {
+        "title": "新就业群体风险治理中的社会工作介入：理论、挑战与对策",
+        "title_en": "Practical Effects, Realistic Predicaments, and Mechanism Innovations in Social Work Participation in Risk Governance for New Employment Groups",
+        "authors": [
+          "王远",
+          "张子月"
+        ],
+        "journal": "甘肃开放大学学报",
+        "year": "2026",
+        "abstract": "平台经济催生的新就业群体面临权益、心理、资源与组织四维交织的系统性风险，传统治理体系陷入适用真空，亟需社会工作介入。然而，既有研究多聚焦社工参与新就业群体风险治理的角色与路径，对其介入的理论基础、现实挑战及应对策略关注不足。为弥合当前研究差距，论文采用案例分析，并构建“风险—角色—过程—效应”分析框架加以考察。研究发现，社工介入的实践效应呈现从个体保护向结构治理的层次跃升，但仍受专业能力不足、服务供给碎片化、资源供需错配与协同机制缺位的制约。为此，应推动权益倡导、心理赋能、资源整合、组织协调四类角色协同，以全流程维权、场景化干预、精准化整合、高质量组织化，进而促进社会工作服务由服务供给向治理赋能转型。",
+        "type": "中文期刊文章",
+        "subject": "平台经济;新就业群体;风险治理;社会工作",
+        "stream": "优先发布",
+        "core": false,
+        "id": "PRP1583543309714849792",
+        "link": "https://www.ncpssd.cn/Literature/readurl?id=PRP1583543309714849792",
+        "source": "国家哲学社会科学文献中心"
+      },
+      {
         "title": "新就业群体婚育风险与社工介入——以外卖骑手为例",
         "title_en": "Marriage and Fertility Risks of the New Employment Groups and Social Work Intervention — A Case Study of Food Delivery Riders",
         "authors": [
@@ -1612,23 +1630,6 @@
         "core": false,
         "id": "PRP1582396445313466368",
         "link": "https://www.ncpssd.cn/Literature/readurl?id=PRP1582396445313466368",
-        "source": "国家哲学社会科学文献中心"
-      },
-      {
-        "title": "智能经济生成的内在机理与政策路径",
-        "title_en": "The Formation Mechanisms and Policy Pathways of the Intelligent Economy",
-        "authors": [
-          "孟祺"
-        ],
-        "journal": "深圳大学学报：人文社会科学版",
-        "year": "2026",
-        "abstract": "智能经济是以人工智能为动力，以算力、算法、高质量数据为基本要素的一种新的经济形态，具有技术角色主体性、生产关系上的人机协同、能力的非线性和技术路线的不可预测等特征。智能经济的生成是技术范式、经济形态与制度框架持续相互反馈的复杂演化过程：技术革命拓展了生产可能性边界；经济系统通过重新配置劳动力、资本等生产要素，重组生产组织模式和流程来创2新的经济形态；制度需要在时滞和摩擦中实现对技术变革和经济形态转变的回应。技术、经济、制度三系统相互影响、相互塑2，促使智能经济生成，其中的关键在于耦合的非线性和非均衡。政策设计应该遵循智能经济生成的演化规律：第一，优化要素供给以夯实技术突破的基础和降低路线的不确定性，优化全国算力资源布局，健全数据基础制度，保持技术路线的多样性储备；第二，推进产业融合以顺应经济响应的路径引导，以场景培育推动智能经济的不断生成，加强行业的数据基础，为人机协同的就业冲击预置缓冲机",
-        "type": "中文期刊文章",
-        "subject": "智能经济;协同演化;人工智能+;生成;人机协同",
-        "stream": "优先发布",
-        "core": false,
-        "id": "PRP1582396445305077760",
-        "link": "https://www.ncpssd.cn/Literature/readurl?id=PRP1582396445305077760",
         "source": "国家哲学社会科学文献中心"
       }
     ],
